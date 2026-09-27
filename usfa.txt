@@ -248,5 +248,29 @@ ngoisao.vnexpress.net###supper_masthead
 ##.ad-images
 www.nguoi-viet.com##video[preload], audio[preload]
 www.nguoi-viet.com##video[autoplay], audio[autoplay]
+! Aug 5, 2026 https://vnexpress.net
+##.banner-top-home.banner-ads
+
+! Aug 5, 2026 https://ngoisao.vnexpress.net
+###supper_masthead
+
+! Aug 8, 2026 https://phe69.lol
+phe69.lol##.active.xem-phim-sex-overlay
+
+! Aug 11, 2026 https://phe69.lol
+phe69.lol##.code-block-3.code-block
+
+! Sep 6, 2026 https://fitgirl-repacks.site
+##.open.jetpack-subscribe-modal
+
+! Sep 7, 2026 https://vnexpress.net
+
+! Sep 20, 2026 https://cobephim.cfd
+##.quality-notice
+
+! Sep 27, 2026 https://guphimz.com
+##.no-pop
+
+
 
 
